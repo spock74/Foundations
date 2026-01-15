@@ -1,0 +1,62 @@
+# --- Common Lisp ---
+*.fasl
+*.fas
+*.lisp-expr
+*.dx64fsl
+*.lx64fsl
+*.wx64fsl
+*.x86fsl
+*.o
+*.lib
+*.sse2fsl
+# CL-Launch and others
+*image*
+*build-report*
+
+# --- Quicklisp ---
+# We generally ignore dependencies installed by Quicklisp
+# unless we are vendoring them.
+quicklisp/
+dists/
+tmp/
+.qlot/
+
+# --- IDEs / Editors ---
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Emacs
+*~
+\#*\#
+.\#*
+auto-save-list
+.elc
+.flycheck*
+
+# Vim
+*.swp
+*.swo
+.netrwhist
+
+# --- MacOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V10
+.Trashes
+
+# --- Build Artifacts ---
+# If using Makefile or scripts that output binaries
+bin/
+build/
+dist/
+
+# --- Environment ---
+.env
+.env.local
+.DS_Store
